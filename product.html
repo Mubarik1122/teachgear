@@ -1,0 +1,64 @@
+<!-- TechGear – Product Details Page -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Product details – TechGear">
+  <title>TechGear | Product Details</title>
+  <!-- Fonts + Main stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Global Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">TechGear</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="cart">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <!-- Product summary + image -->
+  <main class="section">
+    <div class="container">
+      <div class="grid" style="grid-template-columns:1fr 1fr;gap:24px">
+        <div>
+          <img src="laptop.jfif" alt="Product">
+        </div>
+        <div>
+          <h1 style="margin-bottom:8px">Laptop Pro 14</h1>
+          <div class="price" style="margin-bottom:12px">$1299</div>
+          <p style="margin-bottom:16px">Powerful 14-inch laptop with high-performance processor, vivid display and long battery life, perfect for professionals and creators.</p>
+          <div class="row" style="margin-bottom:16px">
+            <input id="qty" class="input" type="number" min="1" value="1" style="max-width:120px">
+            <button class="btn btn-primary add-to-cart">Add to Cart</button>
+          </div>
+          <ul style="list-style:disc;padding-left:18px;color:#334155">
+            <li>14-inch high-resolution display</li>
+            <li>16GB RAM, 512GB SSD</li>
+            <li>Backlit keyboard</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 TechGear</div>
+      <div>Secure Payments • Fast Delivery</div>
+    </div>
+  </footer>
+  <!-- Global JS (cart + interactions) -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

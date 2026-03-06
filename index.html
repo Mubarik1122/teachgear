@@ -1,0 +1,106 @@
+<!-- TechGear – Home Page -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TechGear – Online Electronics Store">
+  <title>TechGear | Home</title>
+  <!-- Fonts + Main stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Global Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">TechGear</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="cart">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1>Latest Electronics, Best Prices</h1>
+        <p>Shop laptops, phones, accessories and more from trusted brands.</p>
+        <div>
+          <a class="btn btn-primary" href="products.html">Shop Now</a>
+          <a class="btn btn-outline" href="#featured">View Featured</a>
+        </div>
+      </div>
+    </section>
+    <div class="header-spacer"></div>
+    <!-- Featured pipeline pipeline: static demo cards -->
+    <section id="featured" class="section">
+      <div class="container">
+        <h2 style="margin-bottom:16px">Featured Products</h2>
+        <div class="grid grid-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Laptop" alt="Laptop">
+            <div class="card-body">
+              <div>Laptop Pro 14</div>
+              <div class="price">$1299</div>
+              <div style="display:flex;gap:8px">
+                <a class="btn btn-outline" href="product.html">Details</a>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Phone" alt="Phone">
+            <div class="card-body">
+              <div>Smartphone X</div>
+              <div class="price">$899</div>
+              <div style="display:flex;gap:8px">
+                <a class="btn btn-outline" href="product.html">Details</a>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Headphones" alt="Headphones">
+            <div class="card-body">
+              <div>NoiseCancel 700</div>
+              <div class="price">$299</div>
+              <div style="display:flex;gap:8px">
+                <a class="btn btn-outline" href="product.html">Details</a>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Watch" alt="Watch">
+            <div class="card-body">
+              <div>SmartWatch S</div>
+              <div class="price">$199</div>
+              <div style="display:flex;gap:8px">
+                <a class="btn btn-outline" href="product.html">Details</a>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 TechGear</div>
+      <div>Secure Payments • Fast Delivery</div>
+    </div>
+  </footer>
+  <!-- Global JS (cart, validation, toggles) -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

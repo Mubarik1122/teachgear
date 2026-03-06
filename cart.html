@@ -1,0 +1,57 @@
+<!-- TechGear – Cart Page (frontend only) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Your cart – TechGear">
+  <title>TechGear | Cart</title>
+  <!-- Fonts + Main stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Global Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">TechGear</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="cart">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <!-- Cart Summary -->
+  <main class="section">
+    <div class="container">
+      <h1 style="margin-bottom:16px">Your Cart</h1>
+      <p style="margin-bottom:12px">Frontend only. Counter increases when you add products.</p>
+      <div class="card" style="padding:16px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>Total items</div>
+          <div class="price" id="cart-total">0</div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-outline" href="products.html">Continue Shopping</a>
+          <button class="btn btn-primary" onclick="alert('Checkout disabled in Deliverable 1')">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 TechGear</div>
+      <div>Secure Payments • Fast Delivery</div>
+    </div>
+  </footer>
+  <!-- Global JS (cart badge + total) -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!-- TechGear – Login Page -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Login – TechGear">
+  <title>TechGear | Login</title>
+  <!-- Fonts + Main stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Global Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">TechGear</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="cart">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <!-- Login Form -->
+  <main class="section">
+    <div class="container">
+      <h1 style="margin-bottom:16px">Welcome Back</h1>
+      <form id="login-form" class="form" novalidate>
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input id="login-email" class="input" type="email" placeholder="you@example.com" required>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="login-pass">Password</label>
+          <input id="login-pass" class="input" type="password" placeholder="Min 8 characters" minlength="8" required>
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label><input type="checkbox" data-toggle="password" data-target="#login-pass"> Show Password</label>
+        </div>
+        <button class="btn btn-primary" type="submit">Login</button>
+      </form>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 TechGear</div>
+      <div>Secure Payments • Fast Delivery</div>
+    </div>
+  </footer>
+  <!-- Global JS (validation + toggles) -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!-- TechGear – Products Page -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse products – TechGear">
+  <title>TechGear | Products</title>
+  <!-- Fonts + Main stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Global Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">TechGear</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="cart">Cart <span class="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <!-- Products Grid -->
+  <main class="section">
+    <div class="container">
+      <h1 style="margin-bottom:16px">All Products</h1>
+      <div class="grid grid-4" style="margin-bottom:24px">
+        <div class="card">
+          <!-- Local/placeholder image -->
+          <img src="laptop.jfif" alt="Laptop">
+          <div class="card-body">
+            <div>Laptop Pro 14</div>
+            <div class="price">$1299</div>
+            <div style="display:flex;gap:8px">
+              <a class="btn btn-outline" href="product.html">Details</a>
+              <button class="btn btn-primary add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="phone.jfif" alt="Phone">
+          <div class="card-body">
+            <div>Smartphone X</div>
+            <div class="price">$899</div>
+            <div style="display:flex;gap:8px">
+              <a class="btn btn-outline" href="product.html">Details</a>
+              <button class="btn btn-primary add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="ipad.jfif" alt="Tablet">
+          <div class="card-body">
+            <div>Tablet Air 11</div>
+            <div class="price">$549</div>
+            <div style="display:flex;gap:8px">
+              <a class="btn btn-outline" href="product.html">Details</a>
+              <button class="btn btn-primary add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="air.jfif" alt="Headphones">
+          <div class="card-body">
+            <div>NoiseCancel 700</div>
+            <div class="price">$299</div>
+            <div style="display:flex;gap:8px">
+              <a class="btn btn-outline" href="product.html">Details</a>
+              <button class="btn btn-primary add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Optional price table for assignment requirement -->
+      <h2 style="margin:16px 0">Quick Price Table</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Laptop Pro 14</td><td>Laptop</td><td>$1299</td></tr>
+          <tr><td>Smartphone X</td><td>Phone</td><td>$899</td></tr>
+          <tr><td>Tablet Air 11</td><td>Tablet</td><td>$549</td></tr>
+          <tr><td>NoiseCancel 700</td><td>Audio</td><td>$299</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 TechGear</div>
+      <div>Secure Payments • Fast Delivery</div>
+    </div>
+  </footer>
+  <!-- Global JS (cart + interactions) -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
